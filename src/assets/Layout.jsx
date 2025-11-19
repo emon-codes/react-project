@@ -1,18 +1,16 @@
-import React from 'react'
-import Header from './shared/Header'
-import Footer from './shared/Footer'
-import { Outlet } from 'react-router'
+import React from "react";
+import Footer from "./shared/Footer";
+import { Outlet } from "react-router";
+import Navbar from "./shared/Navbar";
 
 const Layout = () => {
   return (
     <>
-    <Header/>
-    <Outlet/>
-    <Footer/>
-    
-    
+      <Navbar />
+      <Outlet />
+      <Footer />
     </>
-  )
-}
+  );
+};
 
-export default Layout
+export default Layout;

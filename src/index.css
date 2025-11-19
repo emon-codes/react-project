@@ -1,1 +1,31 @@
 @import "tailwindcss";
+
+@theme{
+
+--color-primary-gray:#E9E9E9;
+--color-extra-light-red:#E63946;
+--color-primary-black:#1A1A2E;
+--color-extra-red:#E63946;
+
+
+--container-max-width: 1720px;
+--container-padding-x: 1rem;
+
+
+}
+
+@layer components{
+    .container{
+        
+        max-width: var(--container-max-width);
+    
+        padding-left:var(--container-padding-x);
+        padding-right: var(--container-padding-x);
+        margin-left: auto;
+        margin-right: auto;
+    
+    
+    
+    }
+
+}
